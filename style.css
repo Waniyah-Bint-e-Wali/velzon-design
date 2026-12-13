@@ -1,0 +1,192 @@
+	<style>
+			#section_1
+			{
+			width:100%;
+			height:200px;
+			background-color:red;
+			}
+			#section_1_1
+			{
+			float:left;
+			width:50%;
+			height:200px;
+			background-color:red;
+			}
+			@media screen and (max-width:768px)
+			{
+				#section_1_1
+				{ width:100%;
+				}
+			}
+			#section_1_2
+			{
+			float:left;
+			width:50%;
+			height:200px;
+			background-color:lightblue;
+			}
+			@media screen and (max-width:768px)
+			{
+				#section_1_2
+				{ display:none;
+				}
+			}
+			
+			#section_2
+			{
+			width:100%;
+			height:200px;
+			background-color:yellow;
+			}
+			#section_2_1
+			{
+			float:left;
+			width:33.33%;
+			height:200px;
+			background-color:green;
+			}
+			@media screen and (max-width:768px)
+			{
+				#section_2_1
+				{ width:50%;
+				}
+			}
+			
+			#section_2_2
+			{
+			float:left;
+			width:33.33%;
+			height:200px;
+			background-color:yellow;
+			}
+			@media screen and (max-width:768px)
+			{
+				#section_2_2
+				{ width:50%;
+				}
+			}
+			#section_2_3
+			{
+			float:left;
+			width:33.33%;
+			height:200px;
+			background-color:red;
+			}
+			@media screen and (max-width:768px)
+			{
+				#section_2_3
+				{ 
+					display:none;
+				}
+			}
+			#section_3
+			{
+			width:100%;
+			height:200px;
+			background-color:gray;
+			}
+			#section_3_1
+			{
+			float:left;
+			width:20%;
+			height:200px;
+			background-color:red;
+			}
+			@media screen and (max-width:768px)
+			{
+				#section_3_1
+				{ width:100%;
+				}
+			}
+			#section_3_2
+			{
+			float:left;
+			width:20%;
+			height:200px;
+			background-color:brown;
+			}
+			@media screen and (max-width:768px)
+			{
+				#section_3_2
+				{ 
+					display:none;
+				}
+			
+			#section_3_3
+			{
+			float:left;
+			width:20%;
+			height:200px;
+			background-color:green;
+			}
+			@media screen and (max-width:768px)
+			{
+				#section_3_3
+				{ 
+					display:none;
+				}
+			
+			#section_3_4
+			{
+			float:left;
+			width:20%;
+			height:200px;
+			background-color:orange;
+			}
+			@media screen and (max-width:768px)
+			{
+				#section_3_4
+				{ 
+					display:none;
+				}
+			
+			#section_3_5
+			{
+			float:left;
+			width:20%;
+			height:200px;
+			background-color:pink;
+			}
+			@media screen and (max-width:768px)
+			{
+				#section_3_5
+				{ 
+					display:none;
+				}
+			
+			#section_4
+			{
+			width:100%;
+			height:200px;
+			background-color:blue;
+			}
+			#section_4_1
+			{
+			float:left;
+			width:20%;
+			height:200px;
+			background-color:pink;
+			}
+			@media screen and (max-width:768px)
+			{
+				#section_4_1
+				{ 	
+					width:100%;
+					height:200px;
+				}
+			
+			#section_4_2
+			{
+			float:left;
+			width:80%;
+			height:200px;
+			background-color:lightgreen;
+			}@media screen and (max-width:768px)
+			{
+				#section_4_2
+				{ 	
+					width:100%;
+					height:200px;
+				}
+			
+		</style>
